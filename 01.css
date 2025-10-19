@@ -1,0 +1,45 @@
+body {
+    background: url("bg.gif");
+    background-size: cover;
+    padding: 3% 25%;
+}
+form input, form label, form a, form button {
+    display: block;
+}
+form {
+    background-color: #FFFFFF42;
+    backdrop-filter: blur(10px);
+    color: black;
+    border-radius: 35px;
+}
+
+h1 {
+    text-align: center;
+}
+
+input {
+    width: 100%;
+    border: 0;
+    background: #A9A9A9;
+    height: 30px;
+    border-radius: 12px;
+    background-image: linear-gradient(to right, Gainsboro, DimGrey);
+}
+
+button {
+    margin: 0 auto;
+}
+
+a {
+    text-align: right;
+}
+
+button {
+    background: #FFFFFF42;
+    border-radius: 5px;
+    padding: 20px;
+    margin: 0 auto;
+    background-image: linear-gradient(to right, DimGrey,Gainsboro); 
+
+
+}
